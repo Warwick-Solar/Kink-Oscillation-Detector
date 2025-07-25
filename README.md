@@ -1,9 +1,9 @@
-# QPP-Detection
-Neural network approach to find QPP in light curves of solar and stellar flares.
+# Kink-Oscillation-Detector
+Neural network approach to find kink oscillations in solar imaging data.
 
 ## Project description
 
-QPP-Detection is the project to detect Quasi Periodic Pulsations (QPP) in solar and stellar flares and a part of our [paper](https://iopscience.iop.org/article/10.3847/1538-4365/ad6f98). To detect QPPs, we used the Fully Convolutional Network (FCN) archtiecture proposed by [Wang et al. (2017)](https://ieeexplore.ieee.org/document/7966039/authors#authors).
+Kink-Oscillation-Detector is the project to detect Quasi Periodic Pulsations (QPP) in solar and stellar flares and a part of our [paper](https://iopscience.iop.org/article/10.3847/1538-4365/ad6f98). To detect QPPs, we used the Fully Convolutional Network (FCN) archtiecture proposed by [Wang et al. (2017)](https://ieeexplore.ieee.org/document/7966039/authors#authors).
 
 The project consists of two main parts:
 - Notebooks to generatate synthetic dataset and train the FCN (**Notebooks** folder)
