@@ -42,7 +42,7 @@ The project consists of two main parts:
  -  After FCN made its predictions, click "Download data as CSV" to get them
 
 
-![](./Use-case/Use-case.gif)
+![](./Use-case/use_case.gif)
 
 ## Contributing
 
