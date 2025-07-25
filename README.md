@@ -1,4 +1,6 @@
 # Kink-Oscillation-Detector
+<img src="Use-case/logo.png" alt="Logo" width="300">
+
 Neural network approach to find kink oscillations in solar imaging data.
 
 ## Project description
