@@ -9,6 +9,7 @@ Developed by researchers at the University of Warwick as part of a study on osci
 ## Table of Contents
 - [How to Set Up and Run the Application](#how-to-set-up-and-run-the-application)
 - [Contributing](#contributing)
+- [Acknowledgement](#acknowledgement)
 - [License](#license)
 
 
