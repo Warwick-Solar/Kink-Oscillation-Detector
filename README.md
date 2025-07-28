@@ -1,47 +1,63 @@
 # Kink-Oscillation-Detector
 <img src="Use-case/logo.png" alt="Logo" width="300">
 
-Neural network approach to find kink oscillations in solar imaging data.
+**Kink-Oscillation-Detectorr** is a lightweight deep learning-based tool for detecting kink oscillations in running-differenced coronal loop videos. The model combines a convolutional neural network (CNN) and an LSTM for spatiotemporal classification, and includes a user-friendly Streamlit interface for browsing and analysing results. Example `.mp4` videos, a training notebook, and reproducible environment files are provided.
 
-## Project description
-
-Kink-Oscillation-Detector is the project to detect Quasi Periodic Pulsations (QPP) in solar and stellar flares and a part of our [paper](https://iopscience.iop.org/article/10.3847/1538-4365/ad6f98). To detect QPPs, we used the Fully Convolutional Network (FCN) archtiecture proposed by [Wang et al. (2017)](https://ieeexplore.ieee.org/document/7966039/authors#authors).
-
-The project consists of two main parts:
-- Notebooks to generatate synthetic dataset and train the FCN (**Notebooks** folder)
-- [Streamlit](https://streamlit.io) browser application to use the FCN pretrained  on the [synthetic dataset]( https://doi.org/10.7910/DVN/UNRTN6
-) for the QPP detection task on custom data (**Application** folder)
+Developed by researchers at the University of Warwick as part of a study on oscillatory processes in the solar corona.
 
 
 ## Table of Contents
-- [Prerequisites](#prerequisites)
-- [How to install and run the application](#how-to-install-and-run-the-application)
-- [Usage](#usage)
+- [How to Set Up and Run the Application](#how-to-set-up-and-run-the-application)
 - [Contributing](#contributing)
 - [License](#license)
 
-## Prerequisites
-- Anaconda/Miniconda distribution installed
 
-## How to install and run the application
- - Clone or copy this project repository
- -  Change your working directory to the root directory of the project: cd <QPP_Detection_folder>
- -  Create new Anaconda environment: _conda env create -f ./Environment/env.yml_
- -  Activate the environment created: _conda activate qpp_detection_
- -  Run the application: _streamlit run ./Application/app.py_
- -  If the steps above are successful you can open the application in your browser by the url _http://localhost:8501_ (it may differ) if it's not opened automatically
+## How to Set Up and Run the Application
 
-## Usage
-**To run the application:**
- -  Change your working directory to the root directory of the project: cd <QPP_Detection_folder>
- -  Activate the environment created: _conda activate qpp_detection_
- -  Run the application: _streamlit run ./Application/app.py_
-   
-**To use the application**:
- -  Open the application in your browser by the url _http://localhost:8501_ (it may differ) if it's not opened automatically
- -  Type the path of folder with QPP data. QPP must be in the .csv format. Each .csv file must contain the 'flux' column with light curve data
- -  Click "Detect" button
- -  After FCN made its predictions, click "Download data as CSV" to get them
+To install and launch the **Kink Oscillation Detector** app, follow the steps below. These instructions assume you have **Anaconda or Miniconda (v24.1.2 or later)** installed.
+
+> 💡 For Windows users: Please use the **Anaconda Prompt**, not the default Command Prompt or PowerShell.
+
+### Installation (First-Time Setup)
+
+1. **Clone or download this repository**:
+   ```bash
+   git clone https://github.com/Warwick-Solar/Kink-Oscillation-Detector.git
+   ```
+   Or download the ZIP archive and extract it.
+
+2. **Navigate to the project directory**:
+   ```bash
+   cd Kink-Oscillation-Detector
+   ```
+   *(If you downloaded the ZIP, the folder might be named `Kink-Oscillation-Detector-main` instead.)*
+
+3. **Create a new Conda environment**:
+   ```bash
+   conda env create -f ./Environment/env.yml
+   ```
+
+4. **Activate the environment**:
+   ```bash
+   conda activate kink_osc_detector
+   ```
+
+### Running the Application
+
+5. **Start the Streamlit app**:
+   ```bash
+   streamlit run ./Application/app.py
+   ```
+
+6. **Open the app in your browser**:  
+   If it doesn’t open automatically, go to:
+   ```
+   http://localhost:8501
+   ```
+   Or check the URL provided in your terminal.
+
+7. **Use the interface to detect kink oscillations**:  
+   Upload or select an `.mp4` video file from the **Test data** folder or your own dataset, adjust the detection threshold, and click **Detect** to process the videos. You can view the results in-browser and download them as a CSV file.
 
 
 ![](./Use-case/use_case.gif)
@@ -53,5 +69,7 @@ The work is supported by STFC Grant ST/X000915/1
 
 ## License
 This project is licensed under the Apache 2.0. License - see the [LICENSE.md](./LICENSE) file for details
+
+
 
 
