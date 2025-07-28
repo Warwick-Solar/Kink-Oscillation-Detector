@@ -1,7 +1,7 @@
 # Kink-Oscillation-Detector
 <img src="Use-case/logo.png" alt="Logo" width="300">
 
-**Kink-Oscillation-Detectorr** is a lightweight deep learning-based tool for detecting kink oscillations in running-differenced coronal loop videos. The model combines a convolutional neural network (CNN) and an LSTM for spatiotemporal classification, and includes a user-friendly Streamlit interface for browsing and analysing results. Example `.mp4` videos, a training notebook, and reproducible environment files are provided.
+**Kink-Oscillation-Detector** is a lightweight deep learning-based tool for detecting kink oscillations in running-differenced coronal loop videos. The model combines a convolutional neural network (CNN) and an LSTM for spatiotemporal classification, and includes a user-friendly Streamlit interface for browsing and analysing results. Example `.mp4` videos, a training notebook, and reproducible environment files are provided.
 
 Developed by researchers at the University of Warwick as part of a study on oscillatory processes in the solar corona.
 
