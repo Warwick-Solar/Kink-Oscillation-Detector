@@ -35,7 +35,7 @@ To install and launch the **Kink Oscillation Detector** app, follow the steps be
 
 3. **Create a new Conda environment**:
    ```bash
-   conda env create -f ./Environment/env.yml
+   conda env create -f ./Environment/env.yaml
    ```
 
 4. **Activate the environment**:
