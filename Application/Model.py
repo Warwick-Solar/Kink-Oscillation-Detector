@@ -4,7 +4,6 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from torchmetrics.classification import MulticlassAccuracy, Accuracy
-from torchvision.models import resnet18
 import pytorch_lightning as pl
 
 
